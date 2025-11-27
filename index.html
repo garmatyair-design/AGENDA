@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini CRM 2.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Mini CRM 2.0</h1>
+
+    <div class="form">
+        <input type="text" id="task" placeholder="Actividad">
+        <input type="text" id="project" placeholder="Proyecto">
+        <select id="status">
+            <option value="Pendiente">Pendiente</option>
+            <option value="En Progreso">En Progreso</option>
+            <option value="Completada">Completada</option>
+        </select>
+        <button id="addBtn">Agregar</button>
+    </div>
+
+    <div class="stats">
+        <p>Total tareas: <span id="total">0</span></p>
+        <p>Completadas: <span id="done">0</span></p>
+        <p>Progreso: <span id="progress">0%</span></p>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Actividad</th>
+                <th>Proyecto</th>
+                <th>Estatus</th>
+            </tr>
+        </thead>
+        <tbody id="taskTable"></tbody>
+    </table>
+
+    <button id="exportBtn" class="export">Exportar Excel</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
